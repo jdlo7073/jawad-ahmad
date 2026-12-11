@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jawad Ahmad - Frontend Developer and Computer Science undergraduate portfolio.">
+  <meta property="og:title" content="Jawad Ahmad | Frontend Developer">
+  <meta property="og:description" content="Portfolio showcasing projects, skills, experience, and achievements.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#08111f">
+  <title>Jawad Ahmad | Frontend Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#introduction" aria-label="Jawad Ahmad home">
+        <span class="brand-mark">JA</span>
+        <span>Jawad Ahmad</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#background">Background</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#blog">Blog</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="introduction" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Available for opportunities</p>
+          <h1 id="hero-title">Hi, I'm <strong>Jawad Ahmad</strong></h1>
+          <p class="hero-role">Frontend Developer &amp; Computer Science Undergraduate</p>
+          <p class="hero-text">I turn thoughtful ideas into accessible, high-performing digital experiences. Currently focused on building polished interfaces and scalable web applications.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <a class="resume-link" href="#" aria-label="Download resume PDF">Download Resume <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Jawad Ahmad's profile photo">
+          <div class="visual-ring"></div>
+          <img class="portrait" src="images/jawad-ahmad.jpg" alt="Jawad Ahmad wearing a suit and tie" fetchpriority="high">
+          <div class="floating-card code-card"><span class="status-dot"></span><code>&lt;build /&gt;</code></div>
+          <div class="floating-card location-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.2 6-11A6 6 0 1 0 6 10c0 5.8 6 11 6 11Z"/><circle cx="12" cy="10" r="2"/></svg>
+            <span>Pakistan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> My journey</p><h2 id="background-title">Background</h2></div>
+          <p>Education and credentials that shaped my technical foundation.</p>
+        </div>
+        <div class="background-grid">
+          <div>
+            <h3 class="group-title">Education</h3>
+            <div class="timeline" id="education-list"></div>
+          </div>
+          <div>
+            <h3 class="group-title">Certifications</h3>
+            <div class="cert-list" id="certification-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Selected work</p><h2 id="projects-title">Featured Projects</h2></div>
+          <div class="filters" role="group" aria-label="Filter projects"></div>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Technical toolkit</p><h2 id="skills-title">Skills</h2></div>
+          <p>Tools and technologies I use to bring ideas to life.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Professional path</p><h2 id="experience-title">Experience</h2></div>
+        </div>
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Kind words</p><h2 id="testimonials-title">Testimonials</h2></div>
+        </div>
+        <div class="testimonial-grid" id="testimonial-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Writing</p><h2 id="blog-title">Articles &amp; Insights</h2></div>
+        </div>
+        <div class="article-grid" id="article-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span></span> Recognition</p><h2 id="achievements-title">Achievements</h2></div>
+        </div>
+        <div class="achievement-grid" id="achievement-grid"></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow light"><span></span> Let's work together</p>
+          <h2 id="contact-title">Have a project in mind? Let's talk.</h2>
+          <p>I'm open to internships, freelance work, and meaningful collaborations. Send me a message and I'll get back to you soon.</p>
+          <div class="contact-details">
+            <a href="mailto:jawadahmad7073@gmail.com"><span class="contact-icon">@</span><span><small>Email</small>jawadahmad7073@gmail.com</span></a>
+            <div><span class="contact-icon">⌖</span><span><small>Location</small>KPK, Pakistan</span></div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/jawad-ahmad-96788b389?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name <span>*</span></label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="jawad Ahmad">
+            <small class="field-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email <span>*</span></label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="jawadahmad7073@gmail.com">
+            <small class="field-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="What's this about?">
+          </div>
+          <div class="form-row">
+            <label for="message">Message <span>*</span></label>
+            <textarea id="message" name="message" required minlength="10" rows="5" placeholder="Tell me about your project..."></textarea>
+            <small class="field-error"></small>
+          </div>
+          <button class="button submit-button" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#introduction"><span class="brand-mark">JA</span><span>Jawad Ahmad</span></a>
+      <p>© <span id="year"></span> Jawad Ahmad. Built with care.</p>
+      <a href="#introduction" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
